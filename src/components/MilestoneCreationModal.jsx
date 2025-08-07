@@ -38,7 +38,7 @@ export default function MilestoneCreationModal({ isOpen, onClose, onCreateMilest
 
   return (
     <div className="fixed inset-0 flex items-center justify-center z-60">
-      <div className="bg-white rounded-lg shadow-lg w-96 border">
+      <div className="bg-gray-50 rounded-lg shadow-lg w-[60rem] border">
         <button
           className="absolute top-4 right-4 text-gray-400 hover:text-gray-600"
           onClick={onClose}
@@ -59,9 +59,6 @@ export default function MilestoneCreationModal({ isOpen, onClose, onCreateMilest
                 value={milestoneName}
                 onChange={(e) => setMilestoneName(e.target.value)}
               />
-              <button className="p-1 hover:bg-gray-100 rounded">
-                <Plus className="w-4 h-4 text-gray-400" />
-              </button>
             </div>
           </div>
 
